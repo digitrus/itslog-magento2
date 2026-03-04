@@ -1,0 +1,20 @@
+{
+    "name": "digitrus/module-itslog-shipping",
+    "description": "Magento 2 shipping module for ItsLog freight calculation API",
+    "type": "magento2-module",
+    "version": "1.0.0",
+    "license": "proprietary",
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "Digitrus\\ItslogShipping\\": ""
+        }
+    },
+    "require": {
+        "magento/module-shipping": "*",
+        "magento/module-quote": "*",
+        "magento/module-store": "*"
+    }
+}
